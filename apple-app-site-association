@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["SV22T37YN4.com.dogukan.Hord"],
+        "components": [
+          { "/": "/open.html", "comment": "Hord: öneri ve zevk kartı bağlantıları" }
+        ]
+      }
+    ]
+  }
+}

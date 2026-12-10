@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Hord</title>
+<!-- Mesajlar / WhatsApp önizlemesi: pusula simgesi yerine Hord ikonu ve ne olduğunu söyleyen bir satır.
+     Kayıt bilgisi "#" sonrasında olduğu için önizleme kayda özel olamaz; genel kalır. -->
+<meta property="og:site_name" content="Hord">
+<meta property="og:title" content="Hord">
+<meta property="og:description" content="Bir arkadaşın sana Hord'dan bir şey gönderdi. Dokun, Hord'da aç.">
+<meta property="og:image" content="icon.png">
+<meta property="og:type" content="website">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<!--
+  Hord'daki "Arkadaşına öner" bağlantısının açtığı sayfa. Kayıt bilgisi adresin "#" sonrasında durur:
+  tarayıcı o kısmı sunucuya göndermez, sayfa da hiçbir yere istek atmaz (afiş bile yüklenmez).
+  Metinler textContent ile yazılır; bağlantıdan gelen hiçbir şey HTML olarak yorumlanmaz.
+-->
+<style>
+  :root { --bg: #f6f3ee; --fg: #1d1b18; --muted: #6f6a62; --accent: #9a6b3f; --card: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #171512; --fg: #f2eee8; --muted: #a59f95; --accent: #d9a46c; --card: #24211d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: var(--bg); color: var(--fg);
+         font: 17px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; }
+  main { width: min(440px, 100% - 40px); background: var(--card); border-radius: 22px; padding: 32px 28px;
+         box-shadow: 0 10px 40px rgba(0,0,0,.12); }
+  .kicker { font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 28px; line-height: 1.15; margin: 8px 0 4px; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  .open { display: block; text-align: center; padding: 14px 18px; border-radius: 999px; background: var(--accent);
+          color: #fff; font-weight: 600; text-decoration: none; }
+  .note { margin-top: 22px; font-size: 14px; color: var(--muted); }
+  .note a { color: var(--accent); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker" id="kicker"></div>
+  <h1 id="title"></h1>
+  <p class="meta" id="meta"></p>
+  <a class="open" id="open" href="hord://"></a>
+  <p class="note"><span id="noApp"></span> <a href="./" id="about"></a></p>
+</main>
+<script>
+(function () {
+  var tr = (navigator.language || "").toLowerCase().indexOf("tr") === 0;
+  var t = tr ? {
+    m: "Film önerisi", s: "Dizi önerisi", b: "Kitap önerisi", generic: "Öneri",
+    open: "Hord'da aç", noApp: "Hord yüklü değil mi? Hord; film, dizi, kitap ve kendi çizimlerin için kişisel bir kütüphane.",
+    about: "Hord hakkında", broken: "Bu bağlantı eksik ya da bozuk.",
+    tasteKicker: "Zevk kartı", tasteTitle: "Bir arkadaşın zevk kartını gönderdi",
+    tasteMeta: "Hord'da açınca uyumunuzu ve birbirinize önerilerinizi görürsünüz.", tasteOpen: "Hord'da karşılaştır"
+  } : {
+    m: "Movie recommendation", s: "Series recommendation", b: "Book recommendation", generic: "Recommendation",
+    open: "Open in Hord", noApp: "Don't have Hord? It's a personal library for movies, series, books and your own artworks.",
+    about: "About Hord", broken: "This link is incomplete or broken.",
+    tasteKicker: "Taste card", tasteTitle: "A friend sent you their taste card",
+    tasteMeta: "Open it in Hord to see how well you match and what you'd recommend each other.", tasteOpen: "Compare in Hord"
+  };
+  document.documentElement.lang = tr ? "tr" : "en";
+
+  var hash = location.hash.replace(/^#/, "");
+  var params = new URLSearchParams(hash);
+  var kind = params.get("k");
+  var title = params.get("t");
+
+  document.getElementById("noApp").textContent = t.noApp;
+  document.getElementById("about").textContent = t.about;
+
+  // Zevk kartı: #c=<sıkıştırılmış kart>. Sayfa kartı çözmez; olduğu gibi uygulamaya verir.
+  if (hash.indexOf("c=") === 0) {
+    document.getElementById("kicker").textContent = t.tasteKicker;
+    document.getElementById("title").textContent = t.tasteTitle;
+    document.getElementById("meta").textContent = t.tasteMeta;
+    var openTaste = document.getElementById("open");
+    openTaste.textContent = t.tasteOpen;
+    openTaste.setAttribute("href", "hord://taste?" + hash);
+    return;
+  }
+
+  if (!title || ["m", "s", "b"].indexOf(kind) < 0) {
+    document.getElementById("title").textContent = t.broken;
+    document.getElementById("open").classList.add("hidden");
+    return;
+  }
+  document.title = title + " · Hord";
+  document.getElementById("kicker").textContent = t[kind] || t.generic;
+  document.getElementById("title").textContent = title;
+  var meta = [params.get("a"), params.get("y")].filter(function (x) { return x; }).join(" · ");
+  document.getElementById("meta").textContent = meta;
+  var open = document.getElementById("open");
+  open.textContent = t.open;
+  open.setAttribute("href", "hord://open?" + hash);
+})();
+</script>
+</body>
+</html>
