@@ -4,7 +4,7 @@ title: Hord — Privacy Policy
 
 # Hord — Privacy Policy
 
-_Last updated: December 8, 2026_
+_Last updated: December 14, 2026_
 
 Hord is a personal library app for the movies, series, books and artworks you keep track of. This policy explains what happens to your information when you use it. The short version: **your library stays on your devices and, if you use iCloud, in your own private iCloud account; Hord has no accounts, no analytics and no advertising.**
 
@@ -60,11 +60,13 @@ Backups and exports are created only when you ask for them and are saved to the 
 
 **Taste card.** "Share My Card" (in Statistics) creates a link that contains the movies, series and books in your library with your ratings and statuses (finished, in progress, want to watch or read). It does not include your notes, dates, lists or artworks. It leaves your device only when you share it. The card is stored in the part of the link after "#", which browsers never send to a server, so the Hord web page does not receive or keep it. When you open a friend's card, the comparison is calculated on your device; nothing is uploaded, and the card is not saved in your library.
 
+**Friends circle.** The circle is off until you turn it on in Settings ▸ Friends. When it is on, Hord keeps a "circle card" in a separate area of your own private iCloud database: the name you chose, and the movies, series and books in your library with your ratings, statuses and notes. In Settings ▸ Friends you can choose to leave out your ratings, your notes, or your watch and reading lists. Your artworks, dates and your own lists are never included. The card is shared through Apple's iCloud sharing (CloudKit) only with the people you invite, read-only; nobody else can see it, and there are no public profiles. When a friend accepts your invitation, Hord also shares their card with you, so you see each other. To make this possible without asking for an email address, the friend's device leaves a short note in Hord's public iCloud database, containing the iCloud sharing link and two random-looking Apple identifiers (not your name or email); it is deleted automatically once the invitation is accepted. The link only works for the person it was shared with. Removing a friend stops sharing in both directions. Turning the circle off deletes your circle card from iCloud and leaves your friends' circles. The developer runs no server for this and cannot see your card or your friends' cards.
+
 ## What Hord does not do
 
 - No account or sign-in.
 - No analytics, tracking or advertising.
-- No selling or sharing of your data.
+- No selling of your data, and no sharing with anyone except the friends you invite to your circle.
 - No access to your location, contacts or microphone. Hord never reads your calendar; it only adds the release dates you choose to it.
 
 ## Children
@@ -87,7 +89,7 @@ Questions about this policy: **hord.app@outlook.com**
 
 # Hord — Gizlilik Politikası
 
-_Son güncelleme: 8 Aralık 2026_
+_Son güncelleme: 14 Aralık 2026_
 
 Hord; takip ettiğin film, dizi, kitap ve tablolar için kişisel bir kütüphane uygulamasıdır. Bu metin, uygulamayı kullanırken bilgilerine ne olduğunu açıklar. Kısaca: **kütüphanen cihazlarında ve iCloud kullanıyorsan kendi özel iCloud hesabında kalır; Hord'da hesap, analiz ya da reklam yoktur.**
 
@@ -143,11 +145,13 @@ Yedek ve dışa aktarma dosyaları yalnızca sen istediğinde oluşturulur ve se
 
 **Zevk kartı.** İstatistikler'deki "Kartımı paylaş", kitaplığındaki film, dizi ve kitapları puanların ve durumlarıyla (bitti, devam ediyor, izlenecek / okunacak) içeren bir bağlantı oluşturur. Notların, tarihlerin, listelerin ve çizimlerin girmez. Bağlantı cihazından yalnızca sen paylaştığında çıkar. Kart, bağlantının "#" işaretinden sonraki kısmında durur; tarayıcılar bu kısmı hiçbir sunucuya göndermez, yani Hord'un web sayfası kartı almaz ve saklamaz. Bir arkadaşının kartını açtığında karşılaştırma senin cihazında hesaplanır; hiçbir şey yüklenmez, kart kitaplığına kaydedilmez.
 
+**Arkadaş çevresi.** Çevre, Ayarlar ▸ Arkadaşlar'dan sen açana kadar kapalıdır. Açıkken Hord, kendi özel iCloud veritabanının ayrı bir bölümünde bir "çevre kartı" tutar: seçtiğin ad ve kitaplığındaki film, dizi ve kitaplar; puanların, durumların ve notlarınla. Ayarlar ▸ Arkadaşlar'da puanlarını, notlarını ya da izleme ve okuma listelerini karta katmamayı seçebilirsin. Tabloların, tarihler ve kendi listelerin hiçbir zaman girmez. Kart, Apple'ın iCloud paylaşımıyla (CloudKit) yalnızca davet ettiğin kişilere, salt okunur olarak açılır; başka kimse göremez, herkese açık profil yoktur. Bir arkadaşın davetini kabul edince Hord onun kartını da sana açar; böylece birbirinizi görürsünüz. Bunun e-posta adresi sormadan yapılabilmesi için arkadaşının cihazı, Hord'un herkese açık iCloud veritabanına kısa bir not bırakır: iCloud paylaşım bağlantısı ve rastgele görünen iki Apple kimliği (adın ya da e-postan değil). Davet kabul edilince bu not kendiliğinden silinir. Bağlantı yalnızca paylaşıldığı kişide çalışır. Bir arkadaşını çıkarmak paylaşımı iki yönde de bitirir. Çevreyi kapatmak çevre kartını iCloud'dan siler ve arkadaşlarının çevrelerinden ayrılır. Geliştiricinin bunun için bir sunucusu yoktur; ne senin kartını ne de arkadaşlarınınkini görebilir.
+
 ## Hord'un yapmadıkları
 
 - Hesap ya da oturum açma yok.
 - Analiz, izleme ya da reklam yok.
-- Verilerin satılmaz, paylaşılmaz.
+- Verilerin satılmaz; çevrene davet ettiğin arkadaşların dışında kimseyle paylaşılmaz.
 - Konum, kişiler ya da mikrofona erişim yok. Hord takvimini hiçbir zaman okumaz; yalnızca seçtiğin çıkış tarihlerini ekler.
 
 ## Çocuklar
