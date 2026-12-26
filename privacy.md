@@ -4,7 +4,7 @@ title: Hord — Privacy Policy
 
 # Hord — Privacy Policy
 
-_Last updated: December 14, 2026_
+_Last updated: December 26, 2026_
 
 Hord is a personal library app for the movies, series, books and artworks you keep track of. This policy explains what happens to your information when you use it. The short version: **your library stays on your devices and, if you use iCloud, in your own private iCloud account; Hord has no accounts, no analytics and no advertising.**
 
@@ -12,7 +12,7 @@ Hord is a personal library app for the movies, series, books and artworks you ke
 
 Everything you add to Hord is stored locally on your device, inside the app's own storage:
 
-- your library (titles, statuses, ratings, dates, notes, lists),
+- your library (titles, statuses, ratings, dates, notes, book quotes, reading days and pages, lists),
 - images you add yourself (book cover photos, artwork images),
 - cover and poster images downloaded for your items,
 - Artwork of the Day images and the artworks you mark as favorites,
@@ -31,8 +31,8 @@ To find details and images for the things you add, Hord contacts the following s
 | Service | When | What is sent |
 |---|---|---|
 | TMDB (The Movie Database) | Searching for, adding or opening a movie or series; searching for an actor or director and opening their page; recommendations and the "New" page (including its collections, and rows built around directors, creators and actors from movies and series you recently watched); checking the series you follow for new and upcoming episodes and showing them, together with what you're in the middle of, in the Home page showcase (images and summaries); keeping the details of your movies and series up to date (about once a day, in the background) | The title or name you search for, or the TMDB ID of the movie, series or person; for the "New" page rows above, the name of a director, creator or actor taken from your recently watched titles. Your watch history itself is not sent |
-| Google Books | Searching for a book in the "Add Book" window and adding the book you chose | The title, author, publisher or ISBN you search for, or the ID of the chosen book |
-| Open Library | Searching for or adding a book; finding covers and summaries; completing missing book details in the background (for example after importing a file); book suggestions; showing a book's average community rating on its page (the result is kept on your device for two weeks) | The title, author, subject or ISBN of the book, or its Open Library ID |
+| Google Books | Searching for a book in the "Add Book" window and adding the book you chose; on the Search page, when Open Library finds only a few books; opening a book that is not in your library, adding a book, completing missing covers, or refreshing covers in Settings (to find a sharper cover) | The title, author, publisher or ISBN you search for, or the ID of the chosen book |
+| Open Library | Searching for or adding a book; finding covers and summaries; completing missing book details in the background (for example after importing a file); book suggestions; showing a book's average community rating on its page (the result is kept on your device for two weeks) | The title, author, publisher, subject or ISBN of the book, or its Open Library ID |
 | Wikipedia | When a book summary is missing | The book title and author |
 | The Met Collection API (The Metropolitan Museum of Art) | Artwork of the Day, while the feature is on: about once a day, and when you browse past days | The ID of the artwork; nothing about you or your library |
 | Wikidata and Wikipedia | Opening an Artwork of the Day, to show its story | The Wikidata ID and article title of the artwork or its artist |
@@ -50,7 +50,7 @@ Streaming-availability information shown in Hord is provided by JustWatch throug
 
 ## Photos and files
 
-When you pick a photo or file (for example a book cover photo, an artwork image, or a file to import), Hord reads only the item you chose. Text and barcode recognition on cover photos happens entirely on your device.
+When you pick a photo or file (for example a book cover photo, an artwork image, or a file to import), Hord reads only the item you chose. Text and barcode recognition on cover photos happens entirely on your device. The same is true when you photograph a book page to save a quote: the text is read on your device, and the page photo is neither stored nor sent anywhere. If you save a quote card to your photo library, Hord only adds that image and never reads your photos.
 
 ## Backups, exports and sharing
 
@@ -60,7 +60,7 @@ Backups and exports are created only when you ask for them and are saved to the 
 
 **Taste card.** "Share My Card" (in Statistics) creates a link that contains the movies, series and books in your library with your ratings and statuses (finished, in progress, want to watch or read). It does not include your notes, dates, lists or artworks. It leaves your device only when you share it. The card is stored in the part of the link after "#", which browsers never send to a server, so the Hord web page does not receive or keep it. When you open a friend's card, the comparison is calculated on your device; nothing is uploaded, and the card is not saved in your library.
 
-**Friends circle.** The circle is off until you turn it on in Settings ▸ Friends. When it is on, Hord keeps a "circle card" in a separate area of your own private iCloud database: the name you chose, and the movies, series and books in your library with your ratings, statuses and notes. In Settings ▸ Friends you can choose to leave out your ratings, your notes, or your watch and reading lists. Your artworks, dates and your own lists are never included. The card is shared through Apple's iCloud sharing (CloudKit) only with the people you invite, read-only; nobody else can see it, and there are no public profiles. When a friend accepts your invitation, Hord also shares their card with you, so you see each other. To make this possible without asking for an email address, the friend's device leaves a short note in Hord's public iCloud database, containing the iCloud sharing link and two random-looking Apple identifiers (not your name or email); it is deleted automatically once the invitation is accepted. The link only works for the person it was shared with. Removing a friend stops sharing in both directions. Turning the circle off deletes your circle card from iCloud and leaves your friends' circles. The developer runs no server for this and cannot see your card or your friends' cards.
+**Friends circle.** The circle is off until you turn it on in Settings ▸ Friends. When it is on, Hord keeps a "circle card" in a separate area of your own private iCloud database: the name you chose, a small profile photo if you add one, and the movies, series and books in your library with your ratings, statuses and notes, and the latest date for each (added, watched or read). Book quotes are added only if you turn on "Show to my friends" for that quote; the quote, its page number, the day you saved it and the note you wrote under it are then included. The photo is optional; it is cropped and shrunk on your device, its location and camera details are removed, and you can delete it at any time. In Settings ▸ Friends you can choose to leave out your ratings, your notes, or your watch and reading lists. Your artworks and your own lists are never included. The card is shared through Apple's iCloud sharing (CloudKit) only with the people you invite, read-only; nobody else can see it, and there are no public profiles. When a friend accepts your invitation, Hord also shares their card with you, so you see each other. To make this possible without asking for an email address, the friend's device leaves a short note in Hord's public iCloud database, containing the iCloud sharing link and two random-looking Apple identifiers (not your name or email); it is deleted automatically once the invitation is accepted. The link only works for the person it was shared with. Removing a friend stops sharing in both directions. Turning the circle off deletes your circle card from iCloud and leaves your friends' circles. The developer runs no server for this and cannot see your card or your friends' cards.
 
 ## What Hord does not do
 
@@ -89,7 +89,7 @@ Questions about this policy: **hord.app@outlook.com**
 
 # Hord — Gizlilik Politikası
 
-_Son güncelleme: 14 Aralık 2026_
+_Son güncelleme: 26 Aralık 2026_
 
 Hord; takip ettiğin film, dizi, kitap ve tablolar için kişisel bir kütüphane uygulamasıdır. Bu metin, uygulamayı kullanırken bilgilerine ne olduğunu açıklar. Kısaca: **kütüphanen cihazlarında ve iCloud kullanıyorsan kendi özel iCloud hesabında kalır; Hord'da hesap, analiz ya da reklam yoktur.**
 
@@ -97,7 +97,7 @@ Hord; takip ettiğin film, dizi, kitap ve tablolar için kişisel bir kütüphan
 
 Hord'a eklediğin her şey cihazında, uygulamanın kendi alanında saklanır:
 
-- kütüphanen (başlıklar, durumlar, puanlar, tarihler, notlar, listeler),
+- kütüphanen (başlıklar, durumlar, puanlar, tarihler, notlar, kitap alıntıları, okuma günleri ve sayfaları, listeler),
 - kendi eklediğin görseller (kitap kapağı fotoğrafları, tablo görselleri),
 - kayıtların için indirilen kapak ve posterler,
 - Günün Eseri görselleri ve favorilere eklediğin eserler,
@@ -116,8 +116,8 @@ Eklediklerinin bilgilerini ve görsellerini bulmak için Hord, cihazından doğr
 | Hizmet | Ne zaman | Ne gönderilir |
 |---|---|---|
 | TMDB (The Movie Database) | Film ya da dizi ararken, eklerken veya açarken; oyuncu ya da yönetmen ararken ve sayfasını açarken; öneriler ve "Yeni" sayfası (koleksiyonları ve son izlediğin film ve dizilerdeki yönetmen, yaratıcı ve oyunculara göre hazırlanan şeritleri dahil); takip ettiğin dizilerin yeni ve yaklaşan bölümlerini kontrol ederken ve bunları yarıda kalanlarla birlikte Ana Sayfa vitrininde gösterirken (görseller ve özetler); filmlerinin ve dizilerinin bilgilerini güncel tutarken (günde bir kez civarı, arka planda) | Aradığın başlık ya da isim veya filmin, dizinin ya da kişinin TMDB kimliği; yukarıdaki "Yeni" sayfası şeritleri için son izlediklerinden alınan bir yönetmen, yaratıcı ya da oyuncunun adı. İzleme geçmişinin kendisi gönderilmez |
-| Google Books | "Kitap Ekle" penceresinde kitap ararken ve seçtiğin kitabı eklerken | Aradığın başlık, yazar, yayınevi ya da ISBN veya seçilen kitabın kimliği |
-| Open Library | Kitap ararken veya eklerken; kapak ve özet bulurken; eksik kitap bilgilerini arka planda tamamlarken (örneğin dosyadan içe aktarmadan sonra); kitap önerilerinde; kitap sayfasında kitabın ortalama okur puanını gösterirken (sonuç cihazında iki hafta saklanır) | Kitabın adı, yazarı, konusu ya da ISBN'i veya Open Library kimliği |
+| Google Books | "Kitap Ekle" penceresinde kitap ararken ve seçtiğin kitabı eklerken; Arama sayfasında, Open Library az kitap bulduğunda; kitaplığında olmayan bir kitabı açarken, kitap eklerken, eksik kapakları tamamlarken ya da Ayarlar'dan kapakları yenilerken (daha net kapak bulmak için) | Aradığın başlık, yazar, yayınevi ya da ISBN veya seçilen kitabın kimliği |
+| Open Library | Kitap ararken veya eklerken; kapak ve özet bulurken; eksik kitap bilgilerini arka planda tamamlarken (örneğin dosyadan içe aktarmadan sonra); kitap önerilerinde; kitap sayfasında kitabın ortalama okur puanını gösterirken (sonuç cihazında iki hafta saklanır) | Kitabın adı, yazarı, yayınevi, konusu ya da ISBN'i veya Open Library kimliği |
 | Wikipedia | Kitap özeti eksikse | Kitabın adı ve yazarı |
 | The Met Collection API (The Metropolitan Museum of Art) | Günün Eseri, özellik açıkken: günde bir kez civarı ve geçmiş günlere bakarken | Eserin kimliği; seninle ya da kütüphanenle ilgili hiçbir şey |
 | Wikidata ve Wikipedia | Günün Eseri'ni açarken, eserin hikâyesini göstermek için | Eserin ya da sanatçının Wikidata kimliği ve madde adı |
@@ -135,7 +135,7 @@ Hord'da gösterilen yayın platformu bilgisi TMDB üzerinden JustWatch tarafınd
 
 ## Fotoğraflar ve dosyalar
 
-Bir fotoğraf ya da dosya seçtiğinde (örneğin kitap kapağı fotoğrafı, tablo görseli ya da içe aktarılacak dosya) Hord yalnızca seçtiğin öğeyi okur. Kapak fotoğraflarındaki yazı ve barkod tanıma tümüyle cihazında yapılır.
+Bir fotoğraf ya da dosya seçtiğinde (örneğin kitap kapağı fotoğrafı, tablo görseli ya da içe aktarılacak dosya) Hord yalnızca seçtiğin öğeyi okur. Kapak fotoğraflarındaki yazı ve barkod tanıma tümüyle cihazında yapılır. Alıntı saklamak için çektiğin kitap sayfasında da böyledir: metin cihazında okunur, sayfanın fotoğrafı saklanmaz ve hiçbir yere gönderilmez. Bir alıntı kartını fotoğraflarına kaydedersen Hord yalnızca o görseli ekler, fotoğraflarını okumaz.
 
 ## Yedekler, dışa aktarma ve paylaşım
 
@@ -145,7 +145,7 @@ Yedek ve dışa aktarma dosyaları yalnızca sen istediğinde oluşturulur ve se
 
 **Zevk kartı.** İstatistikler'deki "Kartımı paylaş", kitaplığındaki film, dizi ve kitapları puanların ve durumlarıyla (bitti, devam ediyor, izlenecek / okunacak) içeren bir bağlantı oluşturur. Notların, tarihlerin, listelerin ve çizimlerin girmez. Bağlantı cihazından yalnızca sen paylaştığında çıkar. Kart, bağlantının "#" işaretinden sonraki kısmında durur; tarayıcılar bu kısmı hiçbir sunucuya göndermez, yani Hord'un web sayfası kartı almaz ve saklamaz. Bir arkadaşının kartını açtığında karşılaştırma senin cihazında hesaplanır; hiçbir şey yüklenmez, kart kitaplığına kaydedilmez.
 
-**Arkadaş çevresi.** Çevre, Ayarlar ▸ Arkadaşlar'dan sen açana kadar kapalıdır. Açıkken Hord, kendi özel iCloud veritabanının ayrı bir bölümünde bir "çevre kartı" tutar: seçtiğin ad ve kitaplığındaki film, dizi ve kitaplar; puanların, durumların ve notlarınla. Ayarlar ▸ Arkadaşlar'da puanlarını, notlarını ya da izleme ve okuma listelerini karta katmamayı seçebilirsin. Tabloların, tarihler ve kendi listelerin hiçbir zaman girmez. Kart, Apple'ın iCloud paylaşımıyla (CloudKit) yalnızca davet ettiğin kişilere, salt okunur olarak açılır; başka kimse göremez, herkese açık profil yoktur. Bir arkadaşın davetini kabul edince Hord onun kartını da sana açar; böylece birbirinizi görürsünüz. Bunun e-posta adresi sormadan yapılabilmesi için arkadaşının cihazı, Hord'un herkese açık iCloud veritabanına kısa bir not bırakır: iCloud paylaşım bağlantısı ve rastgele görünen iki Apple kimliği (adın ya da e-postan değil). Davet kabul edilince bu not kendiliğinden silinir. Bağlantı yalnızca paylaşıldığı kişide çalışır. Bir arkadaşını çıkarmak paylaşımı iki yönde de bitirir. Çevreyi kapatmak çevre kartını iCloud'dan siler ve arkadaşlarının çevrelerinden ayrılır. Geliştiricinin bunun için bir sunucusu yoktur; ne senin kartını ne de arkadaşlarınınkini görebilir.
+**Arkadaş çevresi.** Çevre, Ayarlar ▸ Arkadaşlar'dan sen açana kadar kapalıdır. Açıkken Hord, kendi özel iCloud veritabanının ayrı bir bölümünde bir "çevre kartı" tutar: seçtiğin ad, eklersen küçük bir profil fotoğrafı ve kitaplığındaki film, dizi ve kitaplar; puanların, durumların, notların ve her birinin son tarihiyle (eklendi, izlendi ya da okundu). Kitap alıntıları yalnızca o alıntıda "Arkadaşlarım görsün"ü açarsan eklenir; alıntının metni, sayfa numarası, kaydettiğin gün ve altına yazdığın not birlikte gider. Fotoğraf isteğe bağlıdır; cihazında kırpılıp küçültülür, konum ve kamera bilgisi silinir, dilediğin zaman kaldırabilirsin. Ayarlar ▸ Arkadaşlar'da puanlarını, notlarını ya da izleme ve okuma listelerini karta katmamayı seçebilirsin. Tabloların ve kendi listelerin hiçbir zaman girmez. Kart, Apple'ın iCloud paylaşımıyla (CloudKit) yalnızca davet ettiğin kişilere, salt okunur olarak açılır; başka kimse göremez, herkese açık profil yoktur. Bir arkadaşın davetini kabul edince Hord onun kartını da sana açar; böylece birbirinizi görürsünüz. Bunun e-posta adresi sormadan yapılabilmesi için arkadaşının cihazı, Hord'un herkese açık iCloud veritabanına kısa bir not bırakır: iCloud paylaşım bağlantısı ve rastgele görünen iki Apple kimliği (adın ya da e-postan değil). Davet kabul edilince bu not kendiliğinden silinir. Bağlantı yalnızca paylaşıldığı kişide çalışır. Bir arkadaşını çıkarmak paylaşımı iki yönde de bitirir. Çevreyi kapatmak çevre kartını iCloud'dan siler ve arkadaşlarının çevrelerinden ayrılır. Geliştiricinin bunun için bir sunucusu yoktur; ne senin kartını ne de arkadaşlarınınkini görebilir.
 
 ## Hord'un yapmadıkları
 
