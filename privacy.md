@@ -4,7 +4,7 @@ title: Hord — Privacy Policy
 
 # Hord — Privacy Policy
 
-_Last updated: December 26, 2026_
+_Last updated: December 29, 2026_
 
 Hord is a personal library app for the movies, series, books and artworks you keep track of. This policy explains what happens to your information when you use it. The short version: **your library stays on your devices and, if you use iCloud, in your own private iCloud account; Hord has no accounts, no analytics and no advertising.**
 
@@ -30,11 +30,12 @@ To find details and images for the things you add, Hord contacts the following s
 
 | Service | When | What is sent |
 |---|---|---|
-| TMDB (The Movie Database) | Searching for, adding or opening a movie or series; searching for an actor or director and opening their page; recommendations and the "New" page (including its collections, and rows built around directors, creators and actors from movies and series you recently watched); checking the series you follow for new and upcoming episodes and showing them, together with what you're in the middle of, in the Home page showcase (images and summaries); keeping the details of your movies and series up to date (about once a day, in the background) | The title or name you search for, or the TMDB ID of the movie, series or person; for the "New" page rows above, the name of a director, creator or actor taken from your recently watched titles. Your watch history itself is not sent |
+| TMDB (The Movie Database) | Searching for, adding or opening a movie or series; searching for an actor or director and opening their page; recommendations and the "New" page (including its collections, and rows built around directors, creators and actors from movies and series you recently watched); checking the series you follow for new and upcoming episodes and showing them, together with what you're in the middle of, in the Home page showcase (images and summaries); showing the photo of the newest movie or series a friend added on the Friends page; keeping the details of your movies and series up to date (about once a day, in the background) | The title or name you search for, or the TMDB ID of the movie, series or person; for the "New" page rows above, the name of a director, creator or actor taken from your recently watched titles. Your watch history itself is not sent |
 | Google Books | Searching for a book in the "Add Book" window and adding the book you chose; on the Search page, when Open Library finds only a few books; opening a book that is not in your library, adding a book, completing missing covers, or refreshing covers in Settings (to find a sharper cover) | The title, author, publisher or ISBN you search for, or the ID of the chosen book |
 | Open Library | Searching for or adding a book; finding covers and summaries; completing missing book details in the background (for example after importing a file); book suggestions; showing a book's average community rating on its page (the result is kept on your device for two weeks) | The title, author, publisher, subject or ISBN of the book, or its Open Library ID |
 | Wikipedia | When a book summary is missing | The book title and author |
 | The Met Collection API (The Metropolitan Museum of Art) | Artwork of the Day, while the feature is on: about once a day, and when you browse past days | The ID of the artwork; nothing about you or your library |
+| Wikidata | Opening a movie or series page, to show its awards (the result is kept on your device for up to 30 days) | The TMDB ID of the movie or series, and the Wikidata IDs of the awards to check |
 | Wikidata and Wikipedia | Opening an Artwork of the Day, to show its story | The Wikidata ID and article title of the artwork or its artist |
 
 Where a service requires one, Hord uses the app's own access key; every request identifies the app by name and version; they never include an identifier that names you.
@@ -89,7 +90,7 @@ Questions about this policy: **hord.app@outlook.com**
 
 # Hord — Gizlilik Politikası
 
-_Son güncelleme: 26 Aralık 2026_
+_Son güncelleme: 29 Aralık 2026_
 
 Hord; takip ettiğin film, dizi, kitap ve tablolar için kişisel bir kütüphane uygulamasıdır. Bu metin, uygulamayı kullanırken bilgilerine ne olduğunu açıklar. Kısaca: **kütüphanen cihazlarında ve iCloud kullanıyorsan kendi özel iCloud hesabında kalır; Hord'da hesap, analiz ya da reklam yoktur.**
 
@@ -115,11 +116,12 @@ Eklediklerinin bilgilerini ve görsellerini bulmak için Hord, cihazından doğr
 
 | Hizmet | Ne zaman | Ne gönderilir |
 |---|---|---|
-| TMDB (The Movie Database) | Film ya da dizi ararken, eklerken veya açarken; oyuncu ya da yönetmen ararken ve sayfasını açarken; öneriler ve "Yeni" sayfası (koleksiyonları ve son izlediğin film ve dizilerdeki yönetmen, yaratıcı ve oyunculara göre hazırlanan şeritleri dahil); takip ettiğin dizilerin yeni ve yaklaşan bölümlerini kontrol ederken ve bunları yarıda kalanlarla birlikte Ana Sayfa vitrininde gösterirken (görseller ve özetler); filmlerinin ve dizilerinin bilgilerini güncel tutarken (günde bir kez civarı, arka planda) | Aradığın başlık ya da isim veya filmin, dizinin ya da kişinin TMDB kimliği; yukarıdaki "Yeni" sayfası şeritleri için son izlediklerinden alınan bir yönetmen, yaratıcı ya da oyuncunun adı. İzleme geçmişinin kendisi gönderilmez |
+| TMDB (The Movie Database) | Film ya da dizi ararken, eklerken veya açarken; oyuncu ya da yönetmen ararken ve sayfasını açarken; öneriler ve "Yeni" sayfası (koleksiyonları ve son izlediğin film ve dizilerdeki yönetmen, yaratıcı ve oyunculara göre hazırlanan şeritleri dahil); takip ettiğin dizilerin yeni ve yaklaşan bölümlerini kontrol ederken ve bunları yarıda kalanlarla birlikte Ana Sayfa vitrininde gösterirken (görseller ve özetler); Arkadaşlar sayfasında bir arkadaşının eklediği en yeni film ya da dizinin fotoğrafını gösterirken; filmlerinin ve dizilerinin bilgilerini güncel tutarken (günde bir kez civarı, arka planda) | Aradığın başlık ya da isim veya filmin, dizinin ya da kişinin TMDB kimliği; yukarıdaki "Yeni" sayfası şeritleri için son izlediklerinden alınan bir yönetmen, yaratıcı ya da oyuncunun adı. İzleme geçmişinin kendisi gönderilmez |
 | Google Books | "Kitap Ekle" penceresinde kitap ararken ve seçtiğin kitabı eklerken; Arama sayfasında, Open Library az kitap bulduğunda; kitaplığında olmayan bir kitabı açarken, kitap eklerken, eksik kapakları tamamlarken ya da Ayarlar'dan kapakları yenilerken (daha net kapak bulmak için) | Aradığın başlık, yazar, yayınevi ya da ISBN veya seçilen kitabın kimliği |
 | Open Library | Kitap ararken veya eklerken; kapak ve özet bulurken; eksik kitap bilgilerini arka planda tamamlarken (örneğin dosyadan içe aktarmadan sonra); kitap önerilerinde; kitap sayfasında kitabın ortalama okur puanını gösterirken (sonuç cihazında iki hafta saklanır) | Kitabın adı, yazarı, yayınevi, konusu ya da ISBN'i veya Open Library kimliği |
 | Wikipedia | Kitap özeti eksikse | Kitabın adı ve yazarı |
 | The Met Collection API (The Metropolitan Museum of Art) | Günün Eseri, özellik açıkken: günde bir kez civarı ve geçmiş günlere bakarken | Eserin kimliği; seninle ya da kütüphanenle ilgili hiçbir şey |
+| Wikidata | Film ya da dizi sayfasını açarken, ödüllerini göstermek için (sonuç cihazında en çok 30 gün saklanır) | Filmin ya da dizinin TMDB kimliği ve denetlenen ödüllerin Wikidata kimlikleri |
 | Wikidata ve Wikipedia | Günün Eseri'ni açarken, eserin hikâyesini göstermek için | Eserin ya da sanatçının Wikidata kimliği ve madde adı |
 
 Anahtar isteyen hizmetlere Hord uygulamanın kendi erişim anahtarıyla bağlanır; her istekte uygulamanın adı ile sürümünü bildirir; isteklerde seni tanımlayan hiçbir kimlik yer almaz.
